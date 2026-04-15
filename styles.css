@@ -1,0 +1,16 @@
+/* Simple clean styles for MiniNotes */
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.4;margin:0;background:#f7f8fa;color:#111}
+.container{max-width:720px;margin:36px auto;padding:20px;background:#fff;border:1px solid #e6e9ee;border-radius:8px}
+h1{margin:0 0 18px;font-size:1.6rem}
+label{display:block;margin-top:12px;font-weight:600}
+input,textarea{width:100%;padding:8px 10px;margin-top:6px;border:1px solid #d0d6df;border-radius:6px;font-size:0.95rem}
+button{margin-top:12px;padding:10px 14px;background:#0066cc;color:#fff;border:none;border-radius:6px;cursor:pointer}
+button:hover{background:#0054a3}
+.notes{margin-top:26px}
+.note{padding:12px;border:1px solid #eef2f6;border-radius:6px;margin-bottom:12px;background:#fbfdff}
+.note h3{margin:0 0 6px}
+.meta{font-size:0.8rem;color:#6b7280;margin-bottom:8px}
+.muted{color:#6b7280}
+.errors{margin-bottom:10px}
+.error{background:#fff2f0;color:#7a1f12;padding:8px;border-radius:6px;border:1px solid #ffd6d0}
